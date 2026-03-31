@@ -17,9 +17,6 @@ let width = slides[0].clientWidth
 // Function that moves the slider
 function moveSlide() {
 
-    // Change the CSS transform property of the slider track
-    // translateX moves the element horizontally (left or right)
-    // width * index determines how far the slider should move
     track.style.transform =
         "translateX(-" + (width * index) + "px)"
 
@@ -92,20 +89,15 @@ nextBtn.addEventListener("click", nextSlide)
 // Add click event to PREVIOUS button
 prevBtn.addEventListener("click", () => {
 
-    // If we are not on the first slide
     if (index > 0) {
 
-        // Move one slide backward
         index--
 
     } else {
 
-        // If we are at the first slide
-        // jump to the last real slide
         index = slides.length - 2
     }
 
-    // Move the slider after updating index
     moveSlide()
 
 })
