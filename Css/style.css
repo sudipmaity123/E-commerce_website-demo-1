@@ -3,89 +3,89 @@
 
 /* Universal selector - applies to every element on the page */
 * {
-    margin: 0; /* removes default margin browsers add to elements */
-    padding: 0; /* removes default padding browsers add */
-    box-sizing: border-box; /* makes width & height include padding and border */
-    font-family: "Faustina", sans-serif; /* sets default font for whole website */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Faustina", sans-serif;
 }
 
 /* Applies styles to the entire HTML document */
 html {
-    scroll-behavior: smooth; /* enables smooth scrolling when clicking anchor links */
+    scroll-behavior: smooth;
 }
 
 /* Main container used to center the content */
 .container {
-   max-width: 1200px; /* limits the width so content doesn't stretch too wide */
-   margin: auto; /* centers the container horizontally */
-   padding: 20px; /* adds space inside the container */
+   max-width: 1200px;
+   margin: auto;
+   padding: 20px;
 }
 
 /* Navigation bar */
 .navbar {
-    display: flex; /* activates flexbox layout */
-    align-items: center; /* vertically centers items */
-    justify-content: space-between; /* pushes items to opposite sides */
-    padding: 20px; /* space inside navbar */
-    background-color: #f0f0f0; /* light gray background */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #f0f0f0;
 }
 
 /* Logo text styling */
 .logo {
-    font-size: 30px; /* makes text bigger */
-    font-weight: bold; /* makes text thick */
-    padding-bottom: 10px; /* adds space below logo */
+    font-size: 30px;
+    font-weight: bold;
+    padding-bottom: 10px;
 }
 
 /* Search bar container */
 .search-bar {
-    display: flex; /* places input and button in a row */
-    align-items: center; /* vertically aligns them */
+    display: flex;
+    align-items: center;
 }
 
 /* Input field inside search bar */
 .search-bar input {
-    width: 100%; /* takes full available width */
-    max-width: 600px; /* but never exceed 600px */
-    padding: 10px; /* space inside input box */
-    border: 1px solid #ccc; /* light gray border */
-    border-radius: 5px; /* rounded corners */
-    margin-right: 10px; /* space between input and next element */
+    width: 100%;
+    max-width: 600px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
 }
 
 /* Navigation menu list */
 .nav-items ul {
-    display: flex; /* arranges menu items horizontally */
-    list-style-type: none; /* removes bullet points */
+    display: flex;
+    list-style-type: none;
 }
 
 /* Individual navigation item */
 .nav-items ul li {
-    margin-right: 20px; /* space between menu items */
-    cursor: pointer; /* changes mouse cursor to pointer */
-    transition: 0.3s ease; /* smooth animation effect */
+    margin-right: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
 }
 
 /* Hover effect on navigation item */
 .nav-items ul li:hover {
-    border-bottom: 2px solid black; /* adds underline when hovered */
-    font-size: 1.4rem; /* increases text size slightly */
+    border-bottom: 2px solid black;
+    font-size: 1.4rem;
 }
 
 
 /* Slider container */
 .slider {
-    position: relative; /* allows absolute elements inside it */
-    width: 100%; /* full width */
-    height: 400px; /* fixed height */
-    overflow: hidden; /* hides overflowing images */
-    padding: 30px; /* space inside slider */
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    padding: 30px;
 }
 
 /* Window that shows only visible part of slider */
 .slider-window {
-    width: 100%; /* full width */
-    overflow: hidden; /* hides extra sliding images */
+    width: 100%;
+    overflow: hidden;
 }
 
 /* Track that moves images left and right */
@@ -96,25 +96,25 @@ html {
 
 /* Images inside slider */
 .slider-track img {
-    width: 100%; /* image fills width */
-    height: 400px; /* fixed height */
-    object-fit: cover; /* crops image but keeps proportion */
-    flex-shrink: 0; /* prevents images from shrinking */
+    width: 100%; 
+    height: 400px; 
+    object-fit: cover;
+    flex-shrink: 0;
 }
 
 
 /* Slider arrow buttons */
 .arrow {
-    position: absolute; /* positioned relative to slider */
-    top: 50%; /* place vertically middle */
-    transform: translateY(-50%); /* perfectly center vertically */
-    background: rgba(0, 0, 0, 0.5); /* semi-transparent black */
-    color: white; /* arrow color */
-    border: none; /* removes border */
-    font-size: 30px; /* big arrow */
-    padding: 10px 15px; /* button size */
-    cursor: pointer; /* pointer cursor */
-    z-index: 10; /* keeps arrow above images */
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white; 
+    border: none; 
+    font-size: 30px;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10;
 }
 
 /* Left arrow position */
@@ -129,20 +129,20 @@ html {
 
 /* Category icons container */
 .categories {
-    display: flex; /* horizontal layout */
-    flex-wrap: wrap; /* allows items to move to next row */
-    justify-content: center; /* center items */
-    gap: 40px; /* space between items */
-    margin-top: 40px; /* space above section */
-    padding: 10px; /* inner spacing */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px; 
+    margin-top: 40px;
+    padding: 10px;
 }
 
 /* Single category block */
 .category {
     display: flex;
-    flex-direction: column; /* image above text */
-    align-items: center; /* center horizontally */
-    text-decoration: none; /* removes underline */
+    flex-direction: column; 
+    align-items: center;
+    text-decoration: none; 
     cursor: pointer;
 }
 
@@ -151,15 +151,15 @@ html {
     width: 80px;
     height: 80px;
     padding: 15px;
-    border-radius: 50%; /* makes it circular */
+    border-radius: 50%; 
     background: white;
-    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2); /* shadow effect */
-    transition: 0.3s; /* smooth hover animation */
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2); 
+    transition: 0.3s;
 }
 
 /* Hover effect for icon */
 .category img:hover {
-    transform: scale(1.1); /* enlarges slightly */
+    transform: scale(1.1); 
 }
 
 /* Category name */
@@ -182,7 +182,7 @@ html {
 /* Product grid layout */
 .product-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* responsive grid */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
     gap: 30px;
 }
 
@@ -294,7 +294,7 @@ html {
     color: #fff;
 }
 
-/* Category background colors */
+/* Category sections */
 .watches {
     background-color: #ef4f4f;
     padding: 20px;
