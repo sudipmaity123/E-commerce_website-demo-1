@@ -1,0 +1,408 @@
+/* Importing multiple fonts from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Alyamama:wght@300..900&family=Architects+Daughter&family=Faustina:ital,wght@0,300..800;1,300..800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Universal selector - applies to every element on the page */
+* {
+    margin: 0; /* removes default margin browsers add to elements */
+    padding: 0; /* removes default padding browsers add */
+    box-sizing: border-box; /* makes width & height include padding and border */
+    font-family: "Faustina", sans-serif; /* sets default font for whole website */
+}
+
+/* Applies styles to the entire HTML document */
+html {
+    scroll-behavior: smooth; /* enables smooth scrolling when clicking anchor links */
+}
+
+/* Main container used to center the content */
+.container {
+   max-width: 1200px; /* limits the width so content doesn't stretch too wide */
+   margin: auto; /* centers the container horizontally */
+   padding: 20px; /* adds space inside the container */
+}
+
+/* Navigation bar */
+.navbar {
+    display: flex; /* activates flexbox layout */
+    align-items: center; /* vertically centers items */
+    justify-content: space-between; /* pushes items to opposite sides */
+    padding: 20px; /* space inside navbar */
+    background-color: #f0f0f0; /* light gray background */
+}
+
+/* Logo text styling */
+.logo {
+    font-size: 30px; /* makes text bigger */
+    font-weight: bold; /* makes text thick */
+    padding-bottom: 10px; /* adds space below logo */
+}
+
+/* Search bar container */
+.search-bar {
+    display: flex; /* places input and button in a row */
+    align-items: center; /* vertically aligns them */
+}
+
+/* Input field inside search bar */
+.search-bar input {
+    width: 100%; /* takes full available width */
+    max-width: 600px; /* but never exceed 600px */
+    padding: 10px; /* space inside input box */
+    border: 1px solid #ccc; /* light gray border */
+    border-radius: 5px; /* rounded corners */
+    margin-right: 10px; /* space between input and next element */
+}
+
+/* Navigation menu list */
+.nav-items ul {
+    display: flex; /* arranges menu items horizontally */
+    list-style-type: none; /* removes bullet points */
+}
+
+/* Individual navigation item */
+.nav-items ul li {
+    margin-right: 20px; /* space between menu items */
+    cursor: pointer; /* changes mouse cursor to pointer */
+    transition: 0.3s ease; /* smooth animation effect */
+}
+
+/* Hover effect on navigation item */
+.nav-items ul li:hover {
+    border-bottom: 2px solid black; /* adds underline when hovered */
+    font-size: 1.4rem; /* increases text size slightly */
+}
+
+
+/* Slider container */
+.slider {
+    position: relative; /* allows absolute elements inside it */
+    width: 100%; /* full width */
+    height: 400px; /* fixed height */
+    overflow: hidden; /* hides overflowing images */
+    padding: 30px; /* space inside slider */
+}
+
+/* Window that shows only visible part of slider */
+.slider-window {
+    width: 100%; /* full width */
+    overflow: hidden; /* hides extra sliding images */
+}
+
+/* Track that moves images left and right */
+.slider-track {
+    display: flex; /* keeps images in a row */
+    transition: transform 0.6s ease; /* smooth slide animation */
+}
+
+/* Images inside slider */
+.slider-track img {
+    width: 100%; /* image fills width */
+    height: 400px; /* fixed height */
+    object-fit: cover; /* crops image but keeps proportion */
+    flex-shrink: 0; /* prevents images from shrinking */
+}
+
+
+/* Slider arrow buttons */
+.arrow {
+    position: absolute; /* positioned relative to slider */
+    top: 50%; /* place vertically middle */
+    transform: translateY(-50%); /* perfectly center vertically */
+    background: rgba(0, 0, 0, 0.5); /* semi-transparent black */
+    color: white; /* arrow color */
+    border: none; /* removes border */
+    font-size: 30px; /* big arrow */
+    padding: 10px 15px; /* button size */
+    cursor: pointer; /* pointer cursor */
+    z-index: 10; /* keeps arrow above images */
+}
+
+/* Left arrow position */
+.prev {
+    left: 30px;
+}
+
+/* Right arrow position */
+.next {
+    right: 30px;
+}
+
+/* Category icons container */
+.categories {
+    display: flex; /* horizontal layout */
+    flex-wrap: wrap; /* allows items to move to next row */
+    justify-content: center; /* center items */
+    gap: 40px; /* space between items */
+    margin-top: 40px; /* space above section */
+    padding: 10px; /* inner spacing */
+}
+
+/* Single category block */
+.category {
+    display: flex;
+    flex-direction: column; /* image above text */
+    align-items: center; /* center horizontally */
+    text-decoration: none; /* removes underline */
+    cursor: pointer;
+}
+
+/* Category icon */
+.category img {
+    width: 80px;
+    height: 80px;
+    padding: 15px;
+    border-radius: 50%; /* makes it circular */
+    background: white;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2); /* shadow effect */
+    transition: 0.3s; /* smooth hover animation */
+}
+
+/* Hover effect for icon */
+.category img:hover {
+    transform: scale(1.1); /* enlarges slightly */
+}
+
+/* Category name */
+.category p {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+/* Best deals section */
+.best-deals {
+    padding: 60px;
+    margin-top: 50px;
+}
+
+/* Title of section */
+.best-deals h2 {
+    margin-bottom: 20px;
+}
+
+/* Product grid layout */
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* responsive grid */
+    gap: 30px;
+}
+
+/* Individual product card */
+.product-card {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Product image */
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background: #ffffff;
+    padding: 10px;
+}
+
+/* Price container */
+.price {
+    margin-top: 10px;
+}
+
+/* Old price */
+.old {
+    text-decoration: line-through;
+    color: gray;
+    margin-right: 10px;
+}
+
+/* New price */
+.new {
+    color: red;
+    font-weight: bold;
+}
+
+/* Discount text */
+.off {
+    color: green;
+    margin-left: 10px;
+}
+
+/* Button container */
+.buttons {
+    margin-top: 10px;
+}
+
+/* Buttons */
+.buttons button {
+    padding: 8px 12px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Buy button */
+.buy {
+    background: black;
+    color: white;
+}
+
+/* Hover effect */
+.buy:hover {
+    transform: scale(1.05);
+}
+
+/* Cart button */
+.cart {
+    background: orange;
+    color: white;
+}
+
+/* Hover effect */
+.cart:hover {
+    transform: scale(1.05);
+}
+
+/* Product section spacing */
+.product-section {
+    padding: 50px;
+}
+
+/* Section header */
+.item-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* View all button */
+.view-all {
+    width: 50px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Icon inside button */
+.view-all i {
+    font-size: 20px;
+}
+
+/* Hover effect */
+.view-all:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Category background colors */
+.watches {
+    background-color: #ef4f4f;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.phones {
+    margin-top: 50px;
+    background-color: #6a88eb;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.Appliances {
+    margin-top: 50px;
+    background-color: #62c79c;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.Electronics {
+    margin-top: 50px;
+    background-color: #d9d581;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.Sports {
+    margin-top: 50px;
+    background-color: #c496dd;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Section title spacing */
+.product-section h2 {
+    margin-bottom: 20px;
+}
+
+/* Product layout */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+/* Product card */
+.card {
+    flex-shrink: 1;
+    flex-grow: 1;
+    flex-basis: 200px;
+    max-width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    background: white;
+    cursor: pointer;
+}
+
+/* Card image */
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Footer styling */
+.footer {
+    background: #111;
+    color: white;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+/* Footer layout grid */
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Footer titles */
+.footer-box h3 {
+    margin-bottom: 15px;
+}
+
+/* Footer links */
+.footer-box a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+/* Hover effect */
+.footer-box a:hover {
+    color: white;
+}
+
+/* Copyright section */
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+    color: #aaa;
+}
